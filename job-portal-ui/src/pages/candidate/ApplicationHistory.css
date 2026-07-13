@@ -1,0 +1,77 @@
+.page-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+.application-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.application-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.company-name {
+    color: #64748b;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.status-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Pending */
+.status-badge.pending {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+/* Under Review */
+.status-badge.under_review {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+/* Interview */
+.status-badge.interview {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+/* Selected */
+.status-badge.selected {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* Accepted (if your backend uses ACCEPTED) */
+.status-badge.accepted {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Rejected */
+.status-badge.rejected {
+    background: #fee2e2;
+    color: #dc2626;
+}
+.company-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 15px;
+}

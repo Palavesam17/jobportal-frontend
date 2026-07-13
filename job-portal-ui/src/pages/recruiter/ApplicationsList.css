@@ -1,0 +1,138 @@
+.application-card {
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s ease;
+
+}
+
+
+.application-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+
+
+.page-title {
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.email {
+
+    color:#64748b;
+
+}
+
+
+
+.application-info p {
+
+    margin-top:15px;
+
+}
+
+
+
+.status {
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
+
+
+
+.status.applied {
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+}
+
+
+
+.status.under_review {
+
+    background:#fef3c7;
+
+    color:#d97706;
+
+}
+
+
+
+.status.interview {
+
+    background:#ede9fe;
+
+    color:#7c3aed;
+
+}
+
+
+
+.status.selected {
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+}
+
+
+
+.status.rejected {
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+}
+
+
+
+.application-actions {
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    margin-top:20px;
+
+}
+.company-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 15px;
+}

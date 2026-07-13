@@ -1,0 +1,92 @@
+.job-card {
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s ease;
+
+    height: 100%;
+
+}
+
+
+.job-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+
+.page-title {
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    margin-bottom: 30px;
+
+}
+
+
+.company-name {
+
+    color: #64748b;
+
+}
+
+
+.job-meta p {
+
+    margin-bottom: 8px;
+
+    color: #475569;
+
+}
+
+
+.status-open {
+
+    color: green;
+
+    font-weight: bold;
+
+}
+
+
+.status-close {
+
+    color: red;
+
+    font-weight: bold;
+
+}
+
+
+.job-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+
+}
+
+.company-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 15px;
+}

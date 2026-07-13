@@ -1,0 +1,40 @@
+.page-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+.user-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.user-card h4 {
+    margin-bottom: 12px;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.user-email {
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.user-card p {
+    margin-bottom: 10px;
+    color: #475569;
+}
+
+.user-card .btn {
+    margin-top: 15px;
+}

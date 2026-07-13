@@ -1,0 +1,28 @@
+.about-container {
+    padding: 50px;
+    text-align: center;
+}
+
+
+.about-container h1 {
+    font-size: 40px;
+}
+
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+
+.card {
+
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}

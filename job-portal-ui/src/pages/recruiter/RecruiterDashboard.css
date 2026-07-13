@@ -1,0 +1,123 @@
+.recruiter-dashboard {
+    padding: 20px;
+}
+
+
+.dashboard-title {
+
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #1e293b;
+
+}
+
+
+
+.dashboard-card {
+
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+
+    text-align: center;
+
+    height: 100%;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s ease;
+
+}
+
+
+
+.dashboard-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+
+
+.card-icon {
+
+    font-size: 45px;
+    margin-bottom: 15px;
+
+}
+
+
+
+.dashboard-card h5 {
+
+    font-size: 20px;
+    font-weight: 600;
+
+    color: #334155;
+
+}
+
+
+
+.dashboard-card p {
+
+    color: #64748b;
+    min-height: 45px;
+
+}
+
+
+
+.dashboard-btn {
+
+    display: inline-block;
+
+    padding: 10px 22px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+
+.dashboard-btn:hover {
+
+    color: white;
+    opacity: 0.85;
+
+}
+
+
+
+.btn-primary-custom {
+
+    background: #2563eb;
+
+}
+
+
+
+.btn-success-custom {
+
+    background: #16a34a;
+
+}
+
+
+
+.btn-info-custom {
+
+    background: #0891b2;
+
+}
